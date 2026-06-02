@@ -161,6 +161,7 @@ script タグロード → embed.ts (top-level)
 - [`Development-Guide`](Development-Guide) — ビルド・テスト・lint・ステージ環境変数
 - [`E2E-Plan`](E2E-Plan) — E2E テスト拡充計画 (#411 umbrella)
 - [`E2E-for-Embed-Only-Features`](E2E-for-Embed-Only-Features) — embed (wrapper) にしかない機能の E2E 戦略 (グローバル登録、auto-render、Observer、プラグイン等)
+- [`Maps-Core-Migration-Plan`](Maps-Core-Migration-Plan) — `@geolonia/maps-core` への置き換え可行性調査 (API/hidden-spec/依存/戦略 3 案)
 
 ## このドキュメントの使い方
 
