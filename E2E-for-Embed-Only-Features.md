@@ -1,5 +1,10 @@
 # Embed-Only 機能の E2E ガイド
 
+> **このページは embed の E2E 範囲の正本。**
+> 責任分担: **機能・表示の E2E は [geolonia/maps-core](https://github.com/geolonia/maps-core) の `e2e/` が担保**（`new GeoloniaMap()` 経由、WebGL ピクセル検証まで実施）。
+> **embed の E2E は maps-core が構造的に持てない wrapper グルー専任に縮約**する（[#493](https://github.com/geolonia/embed/issues/493) / 移行は [#491](https://github.com/geolonia/embed/issues/491)）。
+> かつての網羅的拡充計画は [[E2E-Plan]] にあったが、maps-core E2E と重複するため supersede 済み（[[E2E-Plan]] はインフラ参照のみ残置）。
+
 embed-core 切り出し / embed 書き直しを前提に、**embed (wrapper) にしかない機能**を E2E でどう守るかを整理する。lib 側 (将来の maps-core) で書ける部分とは別に、wrapper 固有の挙動を回帰させないためのドキュメント。
 
 参照: [[Core-vs-Wrapper]] / [[Module-Render]] / [[Module-Embed-Entry]] / [[E2E-Plan]]
